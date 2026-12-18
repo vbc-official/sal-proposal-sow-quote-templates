@@ -1,0 +1,17 @@
+{
+  "name": "sal-proposal-sow-quote-templates",
+  "displayName": "Clear B2B Proposals, Statements of Work (SOW), and Order Forms (Chuẩn hóa Proposal B2B, Statement of Work (SOW) và biểu mẫu đặt hàng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-proposal-sow-quote-templates",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Clear B2B Proposals, Statements of Work (SOW), and Order Forms | Chuẩn hóa Proposal B2B, Statement of Work (SOW) và biểu mẫu đặt hàng - Tiêu chuẩn hóa tài liệu đề xuất B2B",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-proposal-sow-quote-templates (Chuẩn hóa Proposal B2B, Statement of Work (SOW) và biểu mẫu đặt hàng) to my current task",
+    "Validate inputs and checklist for sal-proposal-sow-quote-templates"
+  ]
+}
